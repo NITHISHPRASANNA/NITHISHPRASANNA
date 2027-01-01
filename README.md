@@ -8,6 +8,7 @@
 
 **C# / .NET · Azure · Python · Java · Playwright · Full-stack Development**
 
+[![Live Portfolio](https://img.shields.io/badge/PORTFOLIO-VIEW%20LIVE-22D3EE?style=for-the-badge&logo=render&logoColor=0D1117)](https://iamnithishprasanna.onrender.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithish-prasanna-m/)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NITHISHPRASANNA)
 
@@ -16,6 +17,20 @@
 ---
 
 
+
+## 🌐 My developer portfolio
+
+<div align="center">
+
+[![IamNithishPrasanna — Developer Portfolio](https://img.shields.io/badge/IamNithishPrasanna-Visit%20My%20Website-7C3AED?style=for-the-badge&logo=render&logoColor=white)](https://iamnithishprasanna.onrender.com)
+
+**Explore my live portfolio, interactive project showcases, technical expertise and professional experience.**
+
+[Visit portfolio](https://iamnithishprasanna.onrender.com) · [View source code](https://github.com/NITHISHPRASANNA/IamNithishPrasanna)
+
+</div>
+
+---
 
 ## 🌟 Flagship project
 
@@ -47,6 +62,7 @@ I'm a software engineer at **KAARITY**, based in Coimbatore, India, with experie
 - ☁️ **Cloud & data:** Microsoft Azure, Azure Functions, SQL Server, MySQL, Cosmos DB
 - 🧪 **Quality:** Playwright, API automation, end-to-end and web/mobile testing
 - 🤖 **Interests:** AI automation, machine learning, and developer productivity
+- 🌐 **Portfolio:** [IamNithishPrasanna](https://iamnithishprasanna.onrender.com)
 - 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/nithish-prasanna-m/)
 
 ## ⚡ Technology toolkit
@@ -106,7 +122,7 @@ I'm a software engineer at **KAARITY**, based in Coimbatore, India, with experie
 
 ### Let's connect and build something useful.
 
-[LinkedIn](https://www.linkedin.com/in/nithish-prasanna-m/) · [My repositories](https://github.com/NITHISHPRASANNA?tab=repositories)
+[Portfolio](https://iamnithishprasanna.onrender.com) · [LinkedIn](https://www.linkedin.com/in/nithish-prasanna-m/) · [My repositories](https://github.com/NITHISHPRASANNA?tab=repositories)
 
 </div>
 
