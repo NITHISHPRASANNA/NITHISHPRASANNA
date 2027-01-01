@@ -1,6 +1,8 @@
 <div align="center">
 
-# Hi, I'm Nithish Prasanna M 👋
+![Nithish Prasanna M](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:512BD4,100:00C9FF&height=210&section=header&text=Nithish%20Prasanna%20M&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38)
+
+[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Software+Engineer+%40+KAARITY;Building+APIs+%26+Cloud+Solutions;Automation+%7C+AI+%7C+Blockchain)](https://github.com/NITHISHPRASANNA)
 
 ### Software Engineer at KAARITY · Building software, APIs, automation & AI solutions
 
@@ -13,7 +15,29 @@
 
 ---
 
-## About me
+## 🌟 Flagship project
+
+<div align="center">
+
+### Blockchain-Based Land EC Document Verification
+
+[![Explore EC Document Verification](https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NITHISHPRASANNA/ec-document-verification)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-111827?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Blockchain](https://img.shields.io/badge/Blockchain-7C3AED?style=for-the-badge)
+![SHA256](https://img.shields.io/badge/SHA--256-0891B2?style=for-the-badge)
+
+A prototype for registering and checking land Encumbrance Certificate document hashes, combining a Streamlit interface, Flask API and a custom blockchain implementation.
+
+**Document upload → SHA-256 fingerprint → Hash registration → Verification**
+
+</div>
+
+---
+
+## 👨‍💻 About me
 
 I'm a software engineer at **KAARITY**, based in Coimbatore, India, with experience in **development and testing**. I enjoy turning ideas into practical applications, exploring API and test automation, and applying AI/ML to real-world problems.
 
@@ -23,7 +47,7 @@ I'm a software engineer at **KAARITY**, based in Coimbatore, India, with experie
 - 🤖 **Interests:** AI automation, machine learning, and developer productivity
 - 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/nithish-prasanna-m/)
 
-## Technology toolkit
+## ⚡ Technology toolkit
 
 **Languages & application development**
 
@@ -45,7 +69,7 @@ I'm a software engineer at **KAARITY**, based in Coimbatore, India, with experie
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Selected projects
+## 🚀 More projects
 
 | Project | What you'll find |
 | --- | --- |
@@ -55,13 +79,19 @@ I'm a software engineer at **KAARITY**, based in Coimbatore, India, with experie
 | 📊 **[Smart Expense Tracker](https://github.com/NITHISHPRASANNA/smart-expense-tracker)** | Expense tracking with Python, a Streamlit interface, and API integration. |
 | 📱 **[Flutter Calculator](https://github.com/NITHISHPRASANNA/Flutter_simple_calculator)** | A simple calculator mobile app built in Flutter. |
 
-## GitHub activity
+## 📈 GitHub activity
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=NITHISHPRASANNA&show_icons=true&hide_border=true&theme=github_dark)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=NITHISHPRASANNA&show_icons=true&hide_border=true&theme=tokyonight&title_color=22D3EE&icon_color=A78BFA)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NITHISHPRASANNA&layout=compact&hide_border=true&theme=github_dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NITHISHPRASANNA&layout=compact&hide_border=true&theme=tokyonight&title_color=22D3EE&icon_color=A78BFA)
+
+</div>
+
+<div align="center">
+
+![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=NITHISHPRASANNA&theme=tokyo-night&hide_border=true&color=22D3EE&line=A78BFA&point=FFFFFF)
 
 </div>
 
@@ -74,3 +104,5 @@ I'm a software engineer at **KAARITY**, based in Coimbatore, India, with experie
 [LinkedIn](https://www.linkedin.com/in/nithish-prasanna-m/) · [My repositories](https://github.com/NITHISHPRASANNA?tab=repositories)
 
 </div>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:512BD4,100:0D1117&height=100&section=footer)
