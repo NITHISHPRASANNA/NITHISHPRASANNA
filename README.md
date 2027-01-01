@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving%26color=0:080C18,50:4338CA,100:0891B2%26height=220%26section=header%26text=Nithish%20Prasanna%20M%26fontSize=42%26fontColor=FFFFFF%26animation=fadeIn%26fontAlignY=38">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving%26color=0:E0F2FE,50:A5B4FC,100:67E8F9%26height=220%26section=header%26text=Nithish%20Prasanna%20M%26fontSize=42%26fontColor=1E1B4B%26animation=fadeIn%26fontAlignY=38">
-  <img alt="Nithish Prasanna M — Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:080C18,50:4338CA,100:0891B2&height=220&section=header&text=Nithish%20Prasanna%20M&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%">
-</picture>
+<img alt="Nithish Prasanna M — Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:161B22,100:312E81&height=220&section=header&text=Nithish%20Prasanna%20M&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%">
 
 [![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Software+Engineer+%40+KAARITY;Building+APIs+%26+Cloud+Solutions;Automation+%7C+AI+%7C+Blockchain)](https://github.com/NITHISHPRASANNA)
 
@@ -19,7 +15,7 @@
 
 ---
 
-<p align="center"><b>🌗 Theme-aware design:</b> graphics automatically adapt to GitHub's dark and light appearance settings.</p>
+
 
 ## 🌟 Flagship project
 
@@ -92,27 +88,15 @@ I'm a software engineer at **KAARITY**, based in Coimbatore, India, with experie
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=NITHISHPRASANNA&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=NITHISHPRASANNA&amp;show_icons=true&amp;hide_border=true&amp;theme=default">
-  <img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=NITHISHPRASANNA&show_icons=true&hide_border=true&theme=tokyonight">
-</picture>
+<img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=NITHISHPRASANNA&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=22D3EE&text_color=E6EDF3&icon_color=A78BFA">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NITHISHPRASANNA&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NITHISHPRASANNA&amp;layout=compact&amp;hide_border=true&amp;theme=default">
-  <img alt="Most-used languages across public GitHub repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NITHISHPRASANNA&layout=compact&hide_border=true&theme=tokyonight">
-</picture>
+<img alt="Most-used languages across public GitHub repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NITHISHPRASANNA&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=22D3EE&text_color=E6EDF3&icon_color=A78BFA">
 
 </div>
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=NITHISHPRASANNA&amp;theme=tokyo-night&amp;hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=NITHISHPRASANNA&amp;theme=github-light&amp;hide_border=true">
-  <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=NITHISHPRASANNA&theme=tokyo-night&hide_border=true" width="100%">
-</picture>
+<img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=NITHISHPRASANNA&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=22D3EE&line=A78BFA&point=FFFFFF" width="100%">
 
 </div>
 
@@ -126,8 +110,4 @@ I'm a software engineer at **KAARITY**, based in Coimbatore, India, with experie
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0891B2,50:4338CA,100:080C18&amp;height=105&amp;section=footer">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:67E8F9,50:A5B4FC,100:E0F2FE&amp;height=105&amp;section=footer">
-  <img alt="Gradient footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:4338CA,100:080C18&height=105&section=footer" width="100%">
-</picture>
+<img alt="Gradient footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:161B22,100:0D1117&height=105&section=footer" width="100%">
